@@ -3,365 +3,196 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sarwar Uddin · Android apps, web platforms, KDE desktop, local-first software</title>
-<meta name="description" content="Sarwar Uddin builds Android apps, web platforms, KDE Plasma apps and widgets, and local-first software in Dhaka, Bangladesh. Weatherglass, Aviary, Telegraph, Newsroom, Housemate, Workshop, Orrery, ShopKit and more.">
-<meta property="og:title" content="Sarwar Uddin: things I've built">
-<meta property="og:description" content="Android apps, web platforms, KDE Plasma apps and widgets, and local-first software. Dhaka, Bangladesh.">
+<title>Sarwar Uddin</title>
+<meta name="description" content="Sarwar Uddin's corner of the web. Things I've made: a field guide to the birds of Bangladesh, a weather app for Dhaka's air, a detective game on museum objects, a desk orrery for KDE, and more.">
+<meta property="og:title" content="Sarwar Uddin">
+<meta property="og:description" content="Things I've made, mostly for myself and the people around me. Dhaka, Bangladesh.">
 <meta property="og:image" content="https://sarwaruddin.com/assets/og.jpg">
-<meta name="theme-color" content="#0b0b0d">
+<meta name="theme-color" content="#f2eee5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#131210" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="nav">
-  <a class="brand" href="#top">Sarwar Uddin</a>
-  <nav>
-    <a href="#android">Android</a>
-    <a href="#web">Web</a>
-    <a href="#desktop">Desktop</a>
-    <a href="#tools">Tools</a>
-    <a href="https://github.com/sarwar-uddin">GitHub</a>
-    <a href="#work" class="nav-cta">Work with me</a>
-  </nav>
+<header class="top">
+  <div class="wrap top-row">
+    <a class="name" href="#">Sarwar Uddin</a>
+    <nav class="nav"><a href="#things">Things</a><a href="#more">Smaller things</a><a href="#elsewhere">Say hi</a></nav>
+    <p class="status"><span class="dot"></span>Open to new projects</p>
+  </div>
 </header>
 
-<main id="top">
+<main>
 
-<!-- ============================================================ hero -->
-<section class="hero">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="wrap hero-grid">
-    <div class="hero-text">
-      <p class="status"><span class="dot"></span>Open to new projects</p>
-      <p class="kicker">Dhaka, Bangladesh · CSE at North South University</p>
-      <h1>Sarwar Uddin</h1>
-      <p class="lede">I build software people keep: <b>web platforms</b>, <b>Android apps</b>, <b>KDE Plasma widgets</b> and <b>local-first tools</b>. Open source, tested, documented, and shipped finished.</p>
-      <ul class="stats">
-        <li><b>3</b> web apps</li>
-        <li><b>3</b> Android apps</li>
-        <li><b>17</b> open-source repos</li>
-      </ul>
-      <div class="cta">
-        <a class="btn" href="#android">See the work</a>
-        <a class="btn ghost" href="#work">Work with me</a>
-      </div>
-    </div>
-    <div class="hero-phones" aria-label="Orrery, Kinetics and Newsroom on the desktop; Weatherglass, Aviary and Housemate on phones">
-      <a href="#orrery" class="hw hw-back"><span class="hw-bar"><i></i><i></i><i></i></span><img src="assets/orrery.webp" alt="Orrery: the solar system in 3D with tonight's sky"></a>
-      <a href="#kinetics" class="hw hw-mid"><span class="hw-bar"><i></i><i></i><i></i></span><img src="assets/kinetics-hero.webp" alt="Kinetics: caffeine in the blood over a day, two coffees"></a>
-      <a href="#web" class="hw hw-front"><span class="hw-bar"><i></i><i></i><i></i></span><img src="assets/nr-front.webp" alt="Newsroom: a newspaper-style front page with masthead, sections and a numbered Latest column"></a>
-      <a href="#weatherglass" class="hp hp-1"><img src="assets/wg-01.webp" alt="Weatherglass"></a>
-      <a href="#aviary" class="hp hp-2"><img src="assets/av-bird.webp" alt="Aviary"></a>
-      <a href="#housemate" class="hp hp-3"><img src="assets/hm-home-dark.webp" alt="Housemate"></a>
-    </div>
+<!-- ============================================================ hello -->
+<section class="hello wrap">
+  <h1>Hi, I'm Sarwar.</h1>
+  <p class="lede">I study computer science in Dhaka and make things on my computer, mostly for myself and the people around me. Birds, weather, the night sky, old museum objects, Bangla on the web. Nearly all of it is open source, so poke around.</p>
+
+
+  <div class="lately">
+    <h2 class="label">Lately</h2>
+    <ul>
+      <li>Building <a href="rabbithole/">Rabbit Hole</a>, a detective game on museum objects. Today's case is up.</li>
+      <li>Making <a href="bangla-input/">Bangla typing</a> work on phone keyboards.</li>
+      <li>Hanging paintings from The Met on my desktop with <a href="https://github.com/sarwar-uddin/plasma-artwall">Artwall</a>, and ricing KDE, again.</li>
+      <li>Teaching a film recommender to explain itself.</li>
+    </ul>
   </div>
 </section>
 
-<!-- ============================================================ android -->
-<section id="android" class="band band-intro">
-  <div class="wrap">
-    <p class="eyebrow">01 · Android</p>
-    <h2>Apps for the phone in your pocket</h2>
-    <p class="sub">Kotlin and Jetpack Compose. Offline-first, no trackers, no Play Services. Each app has its own look, because each is a different instrument.</p>
-    <p class="links"><a class="btn small ghost" href="https://sarwaruddin.com/fdroid/">Add my F-Droid repo</a><span class="textnote">All three, with automatic updates.</span></p>
-  </div>
-</section>
+<!-- ============================================================ things -->
+<section id="things" class="things">
+  <div class="wrap"><h2 class="label">Things I've made</h2></div>
 
-<article id="weatherglass" class="app app-weatherglass">
-  <div class="wrap app-grid">
-    <div class="app-text">
-      <img class="app-icon" src="assets/icon-weatherglass.svg" alt="" width="64" height="64">
-      <h3>Weatherglass</h3>
-      <p class="tagline">A pocket weather instrument on a black glass dial.</p>
-      <ul class="points">
-        <li><b>Model consensus:</b> ECMWF, GFS, ICON, GEM and JMA side by side, with a confidence score for each.</li>
-        <li><b>Air and heat:</b> AQI against WHO and Bangladesh limits, plus wet-bulb heat stress and a planner for when it's safe to go out.</li>
-        <li><b>History:</b> how today ranks against every year since 1940. Also a scrubbable 48-hour meteogram and home-screen widgets.</li>
-      </ul>
-      <p class="chips"><span>Kotlin</span><span>Compose</span><span>Glance widgets</span><span>Open-Meteo</span></p>
-      <p class="links"><a class="btn small" href="https://github.com/sarwar-uddin/weatherglass/releases/latest">Download APK</a><a class="textlink" href="weatherglass/">Project page</a><a class="textlink" href="https://sarwaruddin.com/fdroid/">F-Droid</a><a class="textlink" href="https://github.com/sarwar-uddin/weatherglass">Source ↗</a></p>
-    </div>
-    <div class="phones">
-      <img src="assets/wg-01.webp" alt="Weatherglass: air quality gauge, AQI 183, with pollutants against WHO limits" loading="lazy">
-      <img src="assets/wg-02.webp" alt="Weatherglass: 48-hour meteogram" loading="lazy">
-      <img src="assets/wg-03.webp" alt="Weatherglass: today against every year since 1940" loading="lazy">
-    </div>
-  </div>
-</article>
-
-<article id="aviary" class="app app-aviary">
-  <div class="wrap app-grid flip">
-    <div class="app-text">
-      <img class="app-icon" src="assets/icon-aviary.webp" alt="" width="64" height="64">
+  <article id="aviary" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">Android app and web guide</p>
       <h3>Aviary</h3>
-      <p class="tagline">A field guide to the birds of Bangladesh · বাংলাদেশের পাখি</p>
-      <ul class="points">
-        <li><b>All 828 species</b> recorded in the country, each with photos, names in English, বাংলা and Latin, field notes and the Wikipedia article.</li>
-        <li><b>Calls and songs</b> for 775 species, with sonograms. A <em>what's around this month</em> view, and a birdwatch log with GPS.</li>
-        <li><b>The data:</b> my own Python pipeline merges Wikipedia, Wikidata, Commons, xeno-canto and the Wildlife Act 2012 schedule into one offline database. Every photo and recording is credited to its author.</li>
-      </ul>
-      <p class="chips"><span>Kotlin</span><span>Compose</span><span>Python</span><span>SQLite</span><span>open data</span></p>
-      <p class="links"><a class="btn small" href="https://github.com/sarwar-uddin/aviary/releases/latest">Download APK</a><a class="textlink" href="aviary/">The guide on the web</a><a class="textlink" href="https://sarwaruddin.com/fdroid/">F-Droid</a><a class="textlink" href="https://github.com/sarwar-uddin/aviary">Source ↗</a></p>
+      <p>A field guide in my pocket to every bird recorded in Bangladesh: all 828, with photos, names in English, বাংলা and Latin, and calls you can play for 775 of them. It works with no internet, out where the birds are.</p>
+      <p>The fun part was the data. A Python pipeline pulls it together from Wikipedia, Wikidata, Commons and xeno-canto, and credits every photographer and recordist.</p>
+      <p class="made">Kotlin · Compose · Python · SQLite</p>
+      <p class="links"><a class="primary" href="aviary/">Web guide</a><a href="https://github.com/sarwar-uddin/aviary/releases/latest">Android app</a><a href="https://github.com/sarwar-uddin/aviary" class="ext">Source</a></p>
     </div>
-    <div class="phones">
-      <img src="assets/av-birds.webp" alt="Aviary: bird of the day, an Asian barred owlet" loading="lazy">
-      <img src="assets/av-bird.webp" alt="Aviary: species page with photo, names and status" loading="lazy">
-      <img src="assets/av-month.webp" alt="Aviary: what's around in November" loading="lazy">
-    </div>
-  </div>
-</article>
-
-<article id="telegraph" class="app app-telegraph">
-  <div class="wrap app-grid">
-    <div class="app-text">
-      <div class="app-icon glyph" aria-hidden="true">·−·</div>
-      <h3>Telegraph</h3>
-      <p class="tagline">Learn Morse code, then send it by sound, flashlight or vibration.</p>
-      <ul class="points">
-        <li><b>Koch method:</b> 40 lessons at full character speed with Farnsworth spacing. Copy at 90% and the next letter unlocks.</li>
-        <li><b>Signal lamp:</b> your phone's torch blinks the message out, with a beacon mode and a full-screen flash for night.</li>
-        <li><b>Straight key:</b> a brass key you tap, decoded live by a decoder that adapts to your speed. The whole app is 1.3 MB.</li>
-      </ul>
-      <p class="chips"><span>Kotlin</span><span>Compose</span><span>AudioTrack</span><span>Camera2 torch</span></p>
-      <p class="links"><a class="btn small" href="https://github.com/sarwar-uddin/telegraph/releases/latest">Download APK</a><a class="textlink" href="https://sarwaruddin.com/fdroid/">F-Droid</a><a class="textlink" href="https://github.com/sarwar-uddin/telegraph">Source ↗</a></p>
-    </div>
-    <div class="phones">
-      <img src="assets/tg-learn.webp" alt="Telegraph: Koch lesson 1" loading="lazy">
-      <img src="assets/tg-signal.webp" alt="Telegraph: sending SOS with the signal lamp" loading="lazy">
-      <img src="assets/tg-key.webp" alt="Telegraph: brass straight key" loading="lazy">
-    </div>
-  </div>
-</article>
-
-<!-- ============================================================ web -->
-<section id="web" class="band newsroom">
-  <div class="wrap">
-    <p class="eyebrow">02 · Web</p>
-    <h2>Platforms you run on your own server</h2>
-    <p class="sub">Full-stack web apps with real workflows behind them, open source and self-hostable. No platform owns your data.</p>
-
-    <h3 class="nr-title">Newsroom</h3>
-    <p class="tagline">A publishing platform built around how editors actually work. A whole newsroom you can run on your own server, not a theme on someone else's platform.</p>
-
-    <figure class="nr-cms">
-      <img src="assets/nr-cms.webp" alt="Newsroom CMS: editing a published article, with Save, Unpublish and Archive, section, byline, tags and a front-page feature switch" loading="lazy">
-      <figcaption>The editor's desk: a published story with its status, byline, section, tags and front-page switch.</figcaption>
+    <figure class="phones">
+      <img src="assets/av-birds.webp" width="360" height="800" alt="Aviary: bird of the day, an Asian barred owlet" loading="lazy">
+      <img src="assets/av-bird.webp" width="360" height="800" alt="Aviary: a species page with photo, names and status" loading="lazy">
+      <img src="assets/av-month.webp" width="360" height="800" alt="Aviary: what's around in November" loading="lazy">
     </figure>
-    <div class="nr-shots">
-      <img src="assets/nr-front.webp" alt="Newsroom front page: masthead, section bar, lead story and a numbered Latest column" loading="lazy">
-      <img src="assets/nr-article.webp" alt="Newsroom article page: section kicker, headline, standfirst, byline and share links" loading="lazy">
+  </article>
+
+  <article id="weatherglass" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">Android app</p>
+      <h3>Weatherglass</h3>
+      <p>In Dhaka the air matters as much as the rain, and most weather apps barely mention it. This one puts air quality next to WHO and Bangladesh limits, tells you when the heat is actually dangerous, and shows five forecast models side by side so you can see when they disagree.</p>
+      <p class="made">Kotlin · Compose · Open-Meteo</p>
+      <p class="links"><a class="primary" href="weatherglass/">Project page</a><a href="https://github.com/sarwar-uddin/weatherglass/releases/latest">Android app</a><a href="https://github.com/sarwar-uddin/weatherglass" class="ext">Source</a></p>
     </div>
-
-    <div class="nr-grid">
-      <div><h4>Editorial workflow</h4><p>Draft, review, publish. Authors submit, editors publish, and an author's piece is locked while it's in review. Unpublishing takes a story off every page at once, and corrections get an "Updated" date.</p></div>
-      <div><h4>Roles that protect people</h4><p>Admin, editor and author roles are enforced on the server. Authors can't see anyone else's work, not even that it exists. There's no public sign-up, and passwords are hashed with Argon2id.</p></div>
-      <div><h4>Reader side</h4><p>A newspaper-style front page, section, author and tag archives, full-text search, RSS, a sitemap, and proper link previews when stories are shared on social media.</p></div>
-      <div><h4>English and Bangla</h4><p>English first. The content model is ready for Bangla, and every date is shown in Dhaka time.</p></div>
-    </div>
-
-    <p class="chips"><span>Next.js</span><span>TypeScript</span><span>PostgreSQL</span><span>Tiptap editor</span><span>Playwright tests</span><span>Docker</span></p>
-    <p class="nr-note"><span class="status"><span class="dot"></span>Open source · AGPL-3.0</span><a class="textlink" href="https://github.com/sarwar-uddin/newsroom">Source ↗</a> If you run a publication, or want to start one, and need a platform like this, <a class="textlink" href="#work">write to me</a>.</p>
-
-    <div class="tool hm-tool" id="housemate">
-      <div class="phones">
-        <img src="assets/hm-home.webp" alt="Housemate home: what you owe so far this month, deposit paid, and a payment waiting to be confirmed" loading="lazy">
-        <img src="assets/hm-money.webp" alt="Housemate money: every line of your share, from rent to meals at the month's cost per meal" loading="lazy">
-        <img src="assets/hm-month.webp" alt="Housemate meals by month: a calendar of the household's daily meal counts" loading="lazy">
-      </div>
-      <div>
-        <h3>Housemate</h3>
-        <p>The money side of a shared flat: rent, bills, groceries split by who ate how many meals, deposits into a shared fund, and who owes whom. It replaces the notebook and the WhatsApp maths with numbers everyone can check.</p>
-        <p>Behind it is a real accounting model: every month balances to zero, mistakes are reversed rather than overwritten, and months close properly. The rules live in the database with row-level security and 264 pgTAP tests.</p>
-        <p class="chips"><span>Next.js</span><span>TypeScript</span><span>Supabase</span><span>PostgreSQL</span><span>pgTAP</span><span>PWA</span></p>
-        <p class="links"><span class="status"><span class="dot"></span>Open source · AGPL-3.0</span><a class="textlink" href="https://github.com/sarwar-uddin/housemate">Source ↗</a></p>
-      </div>
-    </div>
-
-    <div class="bench nr-bench" id="workshop">
-      <p class="status"><span class="dot"></span>In development · open source · AGPL-3.0</p>
-      <h4>Workshop</h4>
-      <p>Inventory and order management for small workshops and shops: products, customers, orders and stock. Stock can't be edited directly: it's designed around a ledger, so every count can be explained. Money never passes through a float, and every design decision is written down.</p>
-      <p>Products and categories run on PostgreSQL end to end; customers, orders, the stock ledger and auth are next. Built one vertical slice at a time.</p>
-      <p class="chips"><span>TypeScript</span><span>React</span><span>Express</span><span>PostgreSQL</span><span>Drizzle</span><span>Zod</span></p>
-      <p class="links"><a class="textlink" href="https://github.com/sarwar-uddin/workshop">Source ↗</a></p>
-    </div>
-
-    <div class="bench nr-bench" id="bangla-input">
-      <p class="status"><span class="dot"></span>Open source · MIT · on npm</p>
-      <h4>bangla-input</h4>
-      <p>Bangla typing for any web page, for people without a Bangla keyboard: Avro-style phonetic input with a popup of real words ranked by how common they are, and a converter that turns old Bijoy (SutonnyMJ) text into Unicode. A zero-dependency core, with adapters for plain form fields, Tiptap/ProseMirror and React. Newsroom's editor uses it.</p>
-      <p class="chips"><span>TypeScript</span><span>Tiptap</span><span>React</span><span>npm</span></p>
-      <p class="links"><a class="btn small" href="bangla-input/">Try it</a><a class="textlink" href="https://github.com/sarwar-uddin/bangla-input">Source ↗</a></p>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================ desktop -->
-<section id="desktop" class="band desktop">
-  <div class="wrap">
-    <p class="eyebrow">03 · Desktop</p>
-    <h2>KDE Plasma 6 apps and widgets</h2>
-    <p class="sub">QML, JavaScript and Python. I use them on my own Arch desktop every day.</p>
-
-    <figure id="livesky" class="feature">
-      <img src="assets/livesky-2.webp" alt="LiveSky in the small hours" loading="lazy">
-      <figcaption>
-        <h3>LiveSky</h3>
-        <p>A lock screen showing the real sky over you: stars and the Milky Way, planets, a realistic Moon, satellites, meteors and <b>live aircraft</b>. It all sits above a city seen from a rooftop, under the real weather.</p>
-        <a class="textlink" href="https://github.com/sarwar-uddin/plasma-livesky">Source ↗</a>
-      </figcaption>
+    <figure class="phones">
+      <img src="assets/wg-01.webp" width="420" height="933" alt="Weatherglass: air quality gauge with pollutants against WHO limits" loading="lazy">
+      <img src="assets/wg-02.webp" width="420" height="933" alt="Weatherglass: 48-hour meteogram" loading="lazy">
+      <img src="assets/wg-03.webp" width="420" height="933" alt="Weatherglass: today against every year since 1940" loading="lazy">
     </figure>
-    <div class="tool" id="orrery">
-      <img src="assets/orrery.webp" alt="Orrery: the solar system in 3D, with the Moon, tonight's sky and the Sun's day for Dhaka" loading="lazy">
-      <div>
-        <h3>Orrery</h3>
-        <p>A desk orrery: the solar system as it is right now in 3D, the Moon's phase, the Sun's day and what's worth looking up at tonight from your city. Run the clock forwards or back at up to a year a second, anywhere from 1800 to 2050.</p>
-        <p>The ephemeris is my own, with no astronomy libraries, and checked against JPL's DE421: the Sun, Moon and inner planets within 1.5′, rise and set times within 8 seconds.</p>
-        <p class="chips"><span>Python</span><span>PySide6</span><span>Kirigami</span><span>three.js</span></p>
-        <a class="textlink" href="https://github.com/sarwar-uddin/orrery">Source ↗</a>
-      </div>
-    </div>
+  </article>
 
-    <div class="cards">
-      <a class="card" href="https://github.com/sarwar-uddin/plasma-observatory">
-        <img src="assets/observatory.webp" alt="Observatory popup: meteogram and air quality" loading="lazy">
-        <h4>Observatory</h4>
-        <p>A weather and air-quality widget: AQI in the panel; a meteogram, PM2.5 against WHO and Bangladesh limits, and today against every year since 1940 in the popup.</p>
-      </a>
-      <a class="card" href="https://github.com/sarwar-uddin/plasma-chronos">
-        <img src="assets/chronos.webp" alt="Chronos clock popup" loading="lazy">
-        <h4>Chronos</h4>
-        <p>A panel clock with a mechanical watch face, a month view and world clocks.</p>
-      </a>
-      <a class="card" href="https://github.com/sarwar-uddin/plasma-now-playing">
-        <img src="assets/nowplaying.webp" alt="Now Playing media card" loading="lazy">
-        <h4>Now Playing</h4>
-        <p>A media widget with album art, a chart-style seek bar, MPRIS controls and listening stats.</p>
-      </a>
-      <a class="card" href="https://github.com/sarwar-uddin/plasma-system-strip">
-        <img src="assets/systemstrip.webp" alt="System Strip monitor" loading="lazy">
-        <h4>System Strip</h4>
-        <p>CPU, RAM, GPU, network and disk drawn as a meteogram, so you can read the last hour at a glance.</p>
-      </a>
+  <article id="rabbithole" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">Web game</p>
+      <h3>Rabbit Hole</h3>
+      <p>A detective game on real museum objects. You get a close crop of something old and sixty minutes. Every clue costs time: widen the photo, read the lab report, follow a word down Wikipedia. Then pin where and when it was made.</p>
+      <p>There are a couple of thousand cases from The Met and Wikimedia, and a daily one that's the same for everybody.</p>
+      <p class="made">React · TypeScript · Python</p>
+      <p class="links"><a class="primary" href="rabbithole/">Play today's case</a><a href="https://github.com/sarwar-uddin/rabbithole" class="ext">Source</a></p>
     </div>
-  </div>
+    <figure class="shot">
+      <img src="assets/rabbithole.webp" width="1400" height="875" alt="Rabbit Hole: a porcelain figure as Exhibit A on a dark corkboard, with a lab report and a witness statement pinned below" loading="lazy">
+    </figure>
+  </article>
+
+  <article id="orrery" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">KDE desktop app</p>
+      <h3>Orrery</h3>
+      <p>A desk orrery for my KDE desktop: the planets where they are right now, the Moon's phase, and what's worth going up on the roof for tonight. You can spin the clock anywhere from 1800 to 2050.</p>
+      <p class="made">Python · PySide6 · Kirigami · three.js</p>
+      <p class="links"><a class="primary ext" href="https://github.com/sarwar-uddin/orrery">Source</a></p>
+    </div>
+    <figure class="shot">
+      <img src="assets/orrery.webp" width="1200" height="618" alt="Orrery: the solar system in 3D, with the Moon, tonight's sky and the Sun's day for Dhaka" loading="lazy">
+    </figure>
+  </article>
+
+  <article id="newsroom" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">Web platform</p>
+      <h3>Newsroom</h3>
+      <p>A publishing platform for a small, independent newsroom: writers draft, editors review and publish, and the front page looks like a newspaper. It runs on your own server.</p>
+      <p class="made">Next.js · TypeScript · PostgreSQL</p>
+      <p class="links"><a class="primary ext" href="https://github.com/sarwar-uddin/newsroom">Source</a></p>
+    </div>
+    <figure class="shot">
+      <img src="assets/nr-cms.webp" width="1400" height="894" alt="Newsroom's editor: a published story with its byline, section, tags and front-page switch" loading="lazy">
+    </figure>
+  </article>
+
+  <article id="housemate" class="piece wrap">
+    <div class="piece-text">
+      <p class="kind">Web app</p>
+      <h3>Housemate</h3>
+      <p>Shared flats here usually keep their accounts in a notebook and a WhatsApp group, and someone always ends up doing the maths at the end of the month. This does it: rent, bills, and groceries split by who ate how many meals.</p>
+      <p class="made">Next.js · Supabase · PostgreSQL</p>
+      <p class="links"><a class="primary ext" href="https://github.com/sarwar-uddin/housemate">Source</a></p>
+    </div>
+    <figure class="phones">
+      <img src="assets/hm-home.webp" width="600" height="1221" alt="Housemate home: what you owe this month and a payment waiting to be confirmed" loading="lazy">
+      <img src="assets/hm-money.webp" width="600" height="1221" alt="Housemate money: every line of your share, from rent to meals" loading="lazy">
+      <img src="assets/hm-month.webp" width="600" height="1221" alt="Housemate meals: a calendar of the household's daily meal counts" loading="lazy">
+    </figure>
+  </article>
 </section>
 
-<!-- ============================================================ tools -->
-<section id="tools" class="band tools">
-  <div class="wrap">
-    <p class="eyebrow">04 · Tools</p>
-    <h2>Local-first software</h2>
-    <p class="sub">They run on your own computer or phone and keep your data there.</p>
-
-    <div class="tool flip" id="shopkit">
-      <div class="phones">
-        <img src="assets/sk-home.webp" alt="ShopKit home: the business, its menu and four tools, in Bangla" loading="lazy">
-        <img src="assets/sk-offer.webp" alt="ShopKit offer post: today's offer for a tea stall, with the old price crossed out" loading="lazy">
-        <img src="assets/sk-price.webp" alt="ShopKit price list: a printable menu with a WhatsApp order QR code" loading="lazy">
-      </div>
-      <div>
-        <h3>ShopKit <span class="bn">শপকিট</span></h3>
-        <p>Everyday paperwork for small shops, restaurants and salons in Bangladesh, Bangla first. Set the business up once and every tool fills itself in: cash memos and invoices (with the amount in words, in lakh and crore), printable price lists, offer posts for Facebook and WhatsApp, and WhatsApp QR stickers.</p>
-        <p>It's an installable web app that works with no internet. Everything stays on the phone; nothing is sent anywhere.</p>
-        <p class="chips"><span>TypeScript</span><span>React</span><span>PWA</span><span>IndexedDB</span><span>Canvas</span></p>
-        <p class="links"><a class="btn small" href="shopkit/">Try it</a></p>
-      </div>
-    </div>
-    <div class="tool" id="kinetics">
-      <img src="assets/kinetics.webp" alt="Kinetics: caffeine concentration over a day after two coffees" loading="lazy">
-      <div>
-        <h3>Kinetics</h3>
-        <p>An educational pharmacokinetics explorer: see what a substance does inside the body over time. It covers 20 substances with parameters cited from the literature, models dosing and accumulation, and warns about combinations. My own PK engine, in PySide6 and Kirigami.</p>
-        <p class="chips"><span>Python</span><span>PySide6</span><span>Kirigami</span><span>SciPy</span></p>
-        <a class="textlink" href="https://github.com/sarwar-uddin/kinetics">Source ↗</a>
-      </div>
-    </div>
-    <div class="tool flip">
-      <img src="assets/sonic-album.webp" alt="Sonic Archive album page" loading="lazy">
-      <div>
-        <h3>Sonic Archive</h3>
-        <p>A catalog for a lossless CD collection that never writes to your music. It splits images by CUE sheet, reads EAC and XLD rip logs for AccurateRip results, shows booklet scans and OBI strips, compares pressings and measures dynamic range.</p>
-        <p class="chips"><span>TypeScript</span><span>React</span><span>Express</span><span>SQLite</span><span>ffmpeg</span></p>
-        <a class="textlink" href="https://github.com/sarwar-uddin/sonic-archive">Source ↗</a>
-      </div>
-    </div>
-    <div class="tool">
-      <img src="assets/staticfm.webp" alt="Static FM tuner" loading="lazy">
-      <div>
-        <h3>Static FM</h3>
-        <p>A web radio for the music you've saved on YouTube, with an early-2000s feel: stations on a tuner dial with static between them, a tape band that keeps copies with yt-dlp, and a record crate for the whole library.</p>
-        <p class="chips"><span>TypeScript</span><span>React</span><span>Express</span><span>yt-dlp</span></p>
-        <a class="textlink" href="https://github.com/sarwar-uddin/static-fm">Source ↗</a>
-      </div>
-    </div>
-
-    <div class="bench" id="cinefile">
-      <p class="status"><span class="dot"></span>In development · source not public yet</p>
-      <h4>Cinefile</h4>
-      <p>A self-hostable film library and recommender. Import your Letterboxd history and it recommends films with the reasons shown, tuned to your mood tonight, favouring good films over merely popular ones. Under it is a hybrid model: text embeddings of each film, collaborative filtering trained on MovieLens, and a learned ranker on top, each measured against simple baselines before it ships.</p>
-      <p>The import, library, film pages and stats work now; the recommender is being built.</p>
-      <p class="chips"><span>Python</span><span>FastAPI</span><span>PostgreSQL + pgvector</span><span>LightGBM</span><span>React</span></p>
-    </div>
-
-  </div>
+<!-- ============================================================ smaller things -->
+<section id="more" class="more wrap">
+  <h2 class="label">Smaller things</h2>
+  <ul class="rows">
+    <li><img src="assets/tg-key.webp" alt="" loading="lazy" class="thumb tall"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/telegraph/releases/latest">Telegraph</a></h4><p>Learn Morse code, then send it with your phone's torch or tap it on a brass key. 1.3 MB.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/telegraph/releases/latest">App</a><a href="https://github.com/sarwar-uddin/telegraph">Source</a></p></li>
+    <li><img src="assets/artwall.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-artwall">Artwall</a></h4><p>A different public-domain painting from The Met on my KDE desktop, every so often.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-artwall">Source</a></p></li>
+    <li><img src="assets/sk-offer.webp" alt="" loading="lazy" class="thumb tall"><div><h4><a class="stretch" href="shopkit/">ShopKit <span lang="bn">শপকিট</span></a></h4><p>Cash memos, price lists and offer posts for small shops, in Bangla, offline on the phone.</p></div><p class="row-links"><a href="shopkit/">Try it</a></p></li>
+    <li><span class="thumb glyph" aria-hidden="true">অ</span><div><h4><a class="stretch" href="bangla-input/">bangla-input</a></h4><p>Type Bangla on any web page without a Bangla keyboard. Newsroom uses it.</p></div><p class="row-links"><a href="bangla-input/">Try it</a><a href="https://github.com/sarwar-uddin/bangla-input">Source</a></p></li>
+    <li><img src="assets/kinetics.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/kinetics">Kinetics</a></h4><p>What caffeine and friends do in your blood over a day, with numbers from the literature.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/kinetics">Source</a></p></li>
+    <li><img src="assets/livesky-2.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-livesky">LiveSky</a></h4><p>A lock screen with the real sky overhead: stars, the Moon, satellites and passing planes.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-livesky">Source</a></p></li>
+    <li><img src="assets/observatory.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-observatory">Observatory</a></h4><p>Weather and air quality in my KDE panel.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-observatory">Source</a></p></li>
+    <li><img src="assets/chronos.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-chronos">Chronos</a></h4><p>A panel clock with a mechanical watch face.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-chronos">Source</a></p></li>
+    <li><img src="assets/nowplaying.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-now-playing">Now Playing</a></h4><p>Album art and listening stats for whatever's playing.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-now-playing">Source</a></p></li>
+    <li><img src="assets/systemstrip.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/plasma-system-strip">System Strip</a></h4><p>CPU, memory and network drawn like a weather chart.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/plasma-system-strip">Source</a></p></li>
+    <li><img src="assets/staticfm.webp" alt="" loading="lazy" class="thumb"><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/static-fm">Static FM</a></h4><p>My saved YouTube music as an old radio, with static between the stations.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/static-fm">Source</a></p></li>
+    <li><span class="thumb glyph" aria-hidden="true">⌗</span><div><h4><a class="stretch" href="https://github.com/sarwar-uddin/workshop">Workshop <em class="tag">in progress</em></a></h4><p>Inventory and orders for small workshops, built slowly and carefully to learn the full stack.</p></div><p class="row-links"><a href="https://github.com/sarwar-uddin/workshop">Source</a></p></li>
+  </ul>
 </section>
 
-<!-- ============================================================ how -->
-<section class="band how">
-  <div class="wrap how-grid">
-    <div><h4>Finished, not started</h4><p>A project is done when it has a release, a README a stranger can follow, and tests where they count.</p></div>
-    <div><h4>Your data stays yours</h4><p>Offline first on the phone, self-hosted on the server. No trackers, and no platform holding the data hostage.</p></div>
-    <div><h4>Built to be trusted</h4><p>Permissions checked on the server, money never in a float, every source cited and every decision written down.</p></div>
-    <div><h4>Each its own look</h4><p>A weather glass, a field guide, a newspaper. The design comes from what the tool is.</p></div>
-  </div>
-</section>
-
-<!-- ============================================================ work -->
-<section id="work" class="band work">
-  <div class="wrap">
-    <p class="eyebrow">Work with me</p>
-    <h2>Let's build the thing you need</h2>
-    <p class="sub">From a full-stack platform to a single widget: I take a project from idea to a finished release, with the source, tests and docs handed over to you.</p>
-    <div class="services">
-      <div><h4>Web platforms</h4><p>Full-stack apps with real workflows: CMSs, inventory and order systems, internal tools. TypeScript, React, Next.js and PostgreSQL.</p></div>
-      <div><h4>Publishing</h4><p>Sites and editorial CMSs for independent publications and newsrooms, with roles, review and self-hosting built in.</p></div>
-      <div><h4>Android apps</h4><p>Native Kotlin and Compose, from idea to signed release, including widgets, offline data and store listings.</p></div>
-      <div><h4>Offline guides from open data</h4><p>The Aviary engine works for any collection: birds, butterflies, plants, a park, a museum. I build the data pipeline and the app.</p></div>
-      <div><h4>Linux and KDE desktop</h4><p>Plasma apps and widgets in QML, Python or Kirigami.</p></div>
-    </div>
-    <div class="process">
-      <div><span>01</span><h4>Scope</h4><p>We agree on what it does, what it doesn't, and what done looks like.</p></div>
-      <div><span>02</span><h4>Build in slices</h4><p>Working pieces you can try early, not one big reveal at the end.</p></div>
-      <div><span>03</span><h4>Tested and documented</h4><p>Tests, a README and the reasoning behind every decision, written down.</p></div>
-      <div><span>04</span><h4>Yours to keep</h4><p>Full source and a clean handover. No lock-in to me or to a platform.</p></div>
-    </div>
-    <div class="contact">
-      <a class="btn" id="mail" href="#work" data-u="avqqhenjenf" data-d="zbp.yvnzabgbec">Email me</a>
-      <a class="btn ghost" href="https://github.com/sarwar-uddin">github.com/sarwar-uddin</a>
-    </div>
-    <p class="note">Tell me what you're making, who it's for and roughly when you need it. I reply within a day or two.</p>
-  </div>
+<!-- ============================================================ elsewhere -->
+<section id="elsewhere" class="elsewhere wrap">
+  <h2 class="label">Say hi</h2>
+  <p class="contact-links">
+    <a class="button" id="mail" href="#elsewhere" data-u="avqqhenjenf" data-d="zbp.yvnzabgbec">Show email address</a>
+    <a href="https://github.com/sarwar-uddin">GitHub</a>
+    <a href="https://sarwaruddin.com/fdroid/">My F-Droid repo</a>
+  </p>
 </section>
 
 </main>
 
-<footer>
-  <p>© 2026 Sarwar Uddin · Dhaka · Everything here is open source unless it says otherwise</p>
+<footer class="wrap foot">
+  <p>Sarwar Uddin, Dhaka · 2026</p>
 </footer>
 
+<dialog id="lightbox" aria-label="Screenshot"><img alt=""><button type="button" aria-label="Close">×</button></dialog>
+
 <script>
-// The address isn't in the page source; it's assembled when a person clicks, to keep scrapers off it.
+// Tap a screenshot to see it bigger.
+(function () {
+  var dlg = document.getElementById("lightbox"), big = dlg.querySelector("img");
+  document.querySelectorAll(".shot img, .phones img").forEach(function (im) {
+    im.tabIndex = 0; im.setAttribute("role", "button");
+    function open() { big.src = im.currentSrc || im.src; big.alt = im.alt; dlg.showModal(); }
+    im.addEventListener("click", open);
+    im.addEventListener("keydown", function (e) { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+  });
+  dlg.addEventListener("click", function () { dlg.close(); });
+})();
+// The address isn't in the page source; it's put together when someone clicks, to keep scrapers off it.
 (function () {
   var a = document.getElementById("mail"); if (!a) return;
   function d(x) { return x.replace(/[a-z]/gi, function (c) { var b = c <= "Z" ? 65 : 97; return String.fromCharCode((c.charCodeAt(0) - b + 13) % 26 + b); }).split("").reverse().join(""); }
   a.addEventListener("click", function (e) {
-    var m = d(a.dataset.u) + "\u0040" + d(a.dataset.d);
     if (a.dataset.shown) return;            // second click follows the mailto link
     e.preventDefault(); a.dataset.shown = "1";
+    var m = d(a.dataset.u) + "@" + d(a.dataset.d);
     a.href = "mai" + "lto:" + m; a.textContent = m;
-    window.location.href = a.href;
   });
 })();
 </script>
